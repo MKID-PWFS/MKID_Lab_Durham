@@ -37,12 +37,12 @@ site-css:
 
 social-network-links:
   email: "mkids@durhamuniversity.onmicrosoft.com"
-  github: "Durham-MKID"
+  github: "MKID-PWFS"
   researchgate: "https://www.researchgate.net/lab/Durham-MKID-Lab-Kieran-OBrien"
 
 
 rss-description: RSS feed for MKID Durham Group
-url-pretty: "mkid-durham.github.io"
+url-pretty: "mkid-pwfs.github.io/MKID_Durham_webpage"
 
 share-links-active:
   twitter: true

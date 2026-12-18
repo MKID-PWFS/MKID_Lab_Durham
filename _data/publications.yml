@@ -105,6 +105,22 @@
 
 - type: conference
   year: 2026
+  title: "The Time Domain Telescope: A Global Spectroscopic Array"
+  projects: [tdt]
+  authors: P. J. Groot, T. Kupfer, <b>K. O'Brien</b>, S. Scaringi, A. Brown, T. Morris, S. Bloemen, B. T. Gänsicke, S. Nissanke, and the TDT Collaboration
+  venue: IAU Symposium, Future Landscape of Astrophysical Transients (arXiv:2611.27758)
+  url: https://arxiv.org/abs/2611.27758
+
+- type: conference
+  year: 2026
+  title: Key technology development for the Time Domain Telescope
+  projects: [tdt]
+  authors: <b>K. O'Brien</b>, P. Groot, S. Scaringi, T. Kupfer, B. Gänsicke, S. Nissanke
+  venue: Expanding Horizons 2026, ESO Garching
+  doi: 10.5281/zenodo.21841632
+
+- type: conference
+  year: 2026
   title: Development of dual feedline MKID readout based on the RFSoC 4x2 board
   projects: [readout]
   authors: <b>D. Geng</b>, <b>K. O'Brien</b>, D. Barr, J. Connolly, T. N. Davies, S. Dimoudi, <b>J. Gill-Fleming</b>, <b>A. Magniez</b>

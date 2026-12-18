@@ -502,3 +502,5 @@
 .home-grid--projects .home-project:nth-child(5n+3) { background: #EDF6F0; border-color: #D3E9DA; border-top-color: #5AA474; }
 .home-grid--projects .home-project:nth-child(5n+4) { background: #FBF7E6; border-color: #EFE6C2; border-top-color: #D2AF45; }
 .home-grid--projects .home-project:nth-child(5n+5) { background: #FAEFEF; border-color: #F0D6D6; border-top-color: #CF6B6B; }
+
+.project-website { margin: 2rem 0 0; }

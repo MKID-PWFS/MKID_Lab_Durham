@@ -21,6 +21,7 @@ navbar-links:
     - "POPY": "projects/popy"
     - "H.O.M.E.R": "projects/readout"
     - "SUPERSMART": "projects/supersmart"
+    - "TDT": "projects/tdt"
   OUR TEAM: "people"
   PUBLICATIONS: "publications"
   NEWS: "news"
